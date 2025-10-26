@@ -1,0 +1,26 @@
+{
+    "name": "gettext",
+    "version": "0.25",
+    "type": "binary",
+    "architecture": "x86_64",
+    "description": "GNU internationalization utilities for multi-lingual message support",
+    "maintainer": "AnmiTaliDev <anmitali198@gmail.com>",
+    "license": "GPL-3.0",
+    "tags": [
+        "gettext",
+        "i18n",
+        "l10n",
+        "internationalization",
+        "localization",
+        "translation",
+        "system"
+    ],
+    "homepage": "https://www.gnu.org/software/gettext/",
+    "dependencies": [],
+    "conflicts": [],
+    "provides": [
+        "gettext"
+    ],
+    "replaces": [],
+    "conf": []
+}
